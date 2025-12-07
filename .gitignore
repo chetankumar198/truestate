@@ -1,0 +1,19 @@
+# Ignore OS + Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Ignore environment files everywhere
+**/.env
+
+# Ignore Node modules
+**/node_modules/
+
+# Ignore build artifacts
+**/build/
+**/dist/
+
+# Logs
+*.log
+logs/
+backend/dataset/sales.csv
